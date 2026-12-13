@@ -1,0 +1,4 @@
+species,n,sepal_length_mean,sepal_length_std,sepal_length_ci95_lower,sepal_length_ci95_upper,sepal_length_anova_p_value,sepal_width_mean,sepal_width_std,sepal_width_ci95_lower,sepal_width_ci95_upper,sepal_width_anova_p_value,petal_length_mean,petal_length_std,petal_length_ci95_lower,petal_length_ci95_upper,petal_length_anova_p_value,petal_width_mean,petal_width_std,petal_width_ci95_lower,petal_width_ci95_upper,petal_width_anova_p_value
+setosa,50,5.01,0.35,4.91,5.11,0.0,3.43,0.38,3.32,3.54,0.0,1.46,0.17,1.41,1.51,0.0,0.25,0.11,0.22,0.28,0.0
+versicolor,50,5.94,0.52,5.79,6.08,0.0,2.77,0.31,2.68,2.86,0.0,4.26,0.47,4.13,4.39,0.0,1.33,0.2,1.27,1.38,0.0
+virginica,50,6.59,0.64,6.41,6.77,0.0,2.97,0.32,2.88,3.07,0.0,5.55,0.55,5.4,5.71,0.0,2.03,0.27,1.95,2.1,0.0
